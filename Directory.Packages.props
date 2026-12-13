@@ -44,7 +44,7 @@
     <PackageVersion Include="Microsoft.Testing.Platform.MSBuild"                Version="2.5.3" />
     <PackageVersion Include="System.IO.Abstractions.TestingHelpers"             Version="$(SystemIOAbstractionsVersion)" />
     <PackageVersion Include="System.Text.Json"                                  Version="10.0.16" />
-    <PackageVersion Include="TUnit"                                             Version="1.91.0" />
+    <PackageVersion Include="TUnit"                                             Version="1.91.2" />
   </ItemGroup>
 
 </Project>
