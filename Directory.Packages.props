@@ -34,7 +34,7 @@
   </ItemGroup>
 
   <ItemGroup>
-    <PackageVersion Include="HtmlAgilityPack" Version="1.13.1" />
+    <PackageVersion Include="HtmlAgilityPack" Version="1.13.2" />
     <PackageVersion Include="System.CommandLine" Version="3.0.1" />
     <PackageVersion Include="System.IO.Abstractions" Version="$(SystemIOAbstractionsVersion)" />
   </ItemGroup>
@@ -44,7 +44,7 @@
     <PackageVersion Include="Microsoft.Testing.Platform.MSBuild"                Version="2.5.3" />
     <PackageVersion Include="System.IO.Abstractions.TestingHelpers"             Version="$(SystemIOAbstractionsVersion)" />
     <PackageVersion Include="System.Text.Json"                                  Version="10.0.16" />
-    <PackageVersion Include="TUnit"                                             Version="1.95.7" />
+    <PackageVersion Include="TUnit"                                             Version="1.95.10" />
   </ItemGroup>
 
 </Project>
